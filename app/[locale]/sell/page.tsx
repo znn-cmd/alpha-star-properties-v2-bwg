@@ -3,6 +3,7 @@
 import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
 import { useState } from 'react';
+import Image from 'next/image';
 import {
   FaCheckCircle,
   FaChartBar,
@@ -825,10 +826,11 @@ function InteractiveStepsSection() {
         <div className="grid lg:grid-cols-2 gap-0">
           {/* Image Section */}
           <div className="relative h-96 lg:h-[500px]">
-            <img
+            <Image
               src={steps[activeStep].image}
               alt={steps[activeStep].title}
-              className="w-full h-full object-cover"
+              fill
+              className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
           </div>

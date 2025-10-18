@@ -38,7 +38,7 @@ export function getDeveloperData(): DeveloperData[] {
   return marketData.developers;
 }
 
-export function getPriceTrends(): PriceTrend[] {
+export function getPriceTrends() {
   return marketData.priceTrends;
 }
 
