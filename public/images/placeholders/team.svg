@@ -1,0 +1,11 @@
+<svg width="400" height="500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="500" fill="#c1a97d"/>
+  <rect x="1" y="1" width="398" height="498" fill="none" stroke="#d3b98a" stroke-width="2"/>
+  <g transform="translate(200, 200)">
+    <circle cx="0" cy="-30" r="40" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-60 20c0-22 27-40 60-40s60 18 60 40v60h-120v-60z" fill="none" stroke="#ffffff" stroke-width="3"/>
+  </g>
+  <text x="200" y="320" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="2">
+    TEAM PHOTO
+  </text>
+</svg>

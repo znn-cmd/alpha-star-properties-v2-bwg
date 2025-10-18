@@ -1,0 +1,11 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#d3b98a"/>
+  <rect x="1" y="1" width="798" height="398" fill="none" stroke="#c1a97d" stroke-width="2"/>
+  <g transform="translate(400, 180)">
+    <rect x="-60" y="-40" width="120" height="80" rx="8" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-40 -20h80m-80 10h60m-60 10h40m-40 10h80" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="280" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="2">
+    ARTICLE IMAGE
+  </text>
+</svg>

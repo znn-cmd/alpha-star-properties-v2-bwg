@@ -1,0 +1,14 @@
+<svg width="1920" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="600" fill="#d3b98a"/>
+  <rect x="1" y="1" width="1918" height="598" fill="none" stroke="#c1a97d" stroke-width="2"/>
+  <g transform="translate(960, 300)">
+    <circle cx="-200" cy="-50" r="80" fill="#c1a97d" opacity="0.3"/>
+    <circle cx="100" cy="-80" r="120" fill="#c1a97d" opacity="0.2"/>
+    <circle cx="-50" cy="100" r="60" fill="#c1a97d" opacity="0.4"/>
+    <circle cx="200" cy="50" r="100" fill="#c1a97d" opacity="0.25"/>
+    <circle cx="-300" cy="80" r="70" fill="#c1a97d" opacity="0.35"/>
+  </g>
+  <text x="960" y="350" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="4">
+    HERO IMAGE
+  </text>
+</svg>
